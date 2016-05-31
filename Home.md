@@ -6,6 +6,8 @@ Gutenberg is built with Sass and [Grunt](http://gruntjs.com/). Fork or download 
 
 The most important files in the repository are:
 
+###Project folder structure
+
 **Sass files in src/style**
 ```
 gutenberg.scss
