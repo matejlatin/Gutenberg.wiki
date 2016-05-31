@@ -4,7 +4,6 @@ Gutenberg is built with Sass and [Grunt](http://gruntjs.com/). Fork or download 
 
 ```npm install gutenberg-web-type```
 
-The most important files in the repository are:
 
 ###Project folder structure
 
