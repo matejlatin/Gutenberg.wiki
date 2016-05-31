@@ -18,7 +18,7 @@ The most important files in the repository are:
 
 *Note: resizing the images with this JavaScript is optional. Images that aren't resized break the grid but the vertical rhythm isn't affected.*
 
-##Setting up your typographic style
+##Setting up a typographic style
 File: ```_gutenberg-config.scss```
 
 ###Edit mode
