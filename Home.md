@@ -7,11 +7,45 @@ Gutenberg is built with Sass and [Grunt](http://gruntjs.com/). Fork or download 
 The most important files in the repository are:
 
 **Sass files in src/style**
-- ```_gutenberg-reset.scss``` *custom reset, adapted from [normalize.css](https://necolas.github.io/normalize.css/)*
-- ```_gutenberg-config.scss``` *the main configuration file*
-- ```_gutenberg-mixins.scss``` *home of all the mixins used in Gutenberg*
-- ```_gutenberg-typography.scss``` *this is where the magic happens, don't make changes if you're not 100% sure*
-- ```_gutenberg-style.scss``` *add your own styles to this file*
+```
+gutenberg.scss
+_gutenberg-config.scss
+helpers
+  _alignment.scss
+  _grid.scss
+layout
+  _aside.scss
+  _base.scss
+  _footer.scss
+  _header.scss
+  _main.scss
+  _section.scss
+mixins
+  _font-size.scss
+  _line-height.scss
+  _margin.scss
+  _padding.scss
+ modules
+  _anchor.scss
+  _article.scss
+  _audio.scss
+  _canvas.scss
+  _code.scss
+  _details.scss
+  _figure.scss
+  _form.scss
+  _headline.scss
+  _horizontal-rule.scss
+  _image.scss
+  _list.scss
+  _navigation.scss
+  _progress.scss
+  _quote.scss
+  _table.scss
+  _template.scss
+  _text.scss
+  _video.scss
+```
 
 **JavaScript files in src/js**
 - ```main.js``` *includes the 'fix image height' script that resizes images so they fit into grid*
