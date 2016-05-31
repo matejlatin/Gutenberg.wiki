@@ -1,6 +1,6 @@
 * [Getting Started](https://github.com/matejlatin/Gutenberg/wiki#getting-started)
   * [Installation](https://github.com/matejlatin/Gutenberg/wiki#installation)
-  * [Project structure]()
+  * [Project folder structure](https://github.com/matejlatin/Gutenberg/wiki#project-folder-structure)
 * [Setting up a typographic style](https://github.com/matejlatin/Gutenberg/wiki#setting-up-a-typographic-style)
   * [Edit mode](https://github.com/matejlatin/Gutenberg/wiki#edit-mode)
   * [Themes](https://github.com/matejlatin/Gutenberg/wiki#themes)
