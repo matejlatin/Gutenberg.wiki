@@ -130,7 +130,7 @@ $color-link-visited: $color-font-light;
 ```
 
 ###Headings options
-File: ```/src/style/_heading.scss```
+File: ```/src/style/modules/_heading.scss```
 
 All heading sizes, line-heights and margins are all stored in this Sass map.
 
@@ -148,7 +148,7 @@ $headings: (
 Numbers from left to right are: font-size, line-height, margin-top, margin-bottom.
 
 ###Horizontal rule
-File: ```/src/style/_horizontal-rule.scss```
+File: ```/src/style/modules/_horizontal-rule.scss```
 
 Horizontal rule comes in two styles: line and type. General settings for horizontal rule are ```$hr-margin``` (for mobile), ```$hr-mobile-desktop``` (can match $hr-margin if no difference for desktop screens required) and ```$hr-color```.
 
