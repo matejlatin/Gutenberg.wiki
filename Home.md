@@ -1,11 +1,11 @@
-##Getting started
-###Installation
+## Getting started
+### Installation
 Gutenberg is built with Sass and [Grunt](http://gruntjs.com/). Fork or download the repository to get started.
 
 ```npm install gutenberg-web-type```
 
 
-###Project folder structure
+### Project folder structure
 
 **Sass files in src/style**
 ```
@@ -53,17 +53,17 @@ mixins
 
 *Note: resizing the images with this JavaScript is optional. Images that aren't resized break the grid but the vertical rhythm isn't affected.*
 
-##Setting up a typographic style
+## Setting up a typographic style
 File: ```_gutenberg-config.scss```
 
-###Edit mode
+### Edit mode
 Disables or enables the toggle baseline grid button.
 
 ```sass
 $edit-mode: true; // [ true / false ] - Enables/disables the grid toggle button.
 ```
 
-###Themes
+### Themes
 Choose from 2 default themes or go for the custom option.
 
 ```sass
@@ -74,7 +74,7 @@ $custom-font-headings: null !default;
 
 You need to provide a custom font stack if you go for the custom option: ```"Libre Baskerville", Georgia, serif```
 
-###Paragraph indenting
+### Paragraph indenting
 *New since 1.1 update.* Paragraphs have no breaks between them but the first line of a paragraph following another paragraph is indented.
 
 <img src="https://cloud.githubusercontent.com/assets/3218960/12720213/7a3180fa-c8f1-11e5-8ad4-654681d43f44.png" alt="Indented paragraphs" width="450" style="border:1px solid #ccc">
@@ -85,7 +85,7 @@ You need to provide a custom font stack if you go for the custom option: ```"Lib
 $paragraph-indent: false; // [ true / false ]
 ```
 
-###Base sizes
+### Base sizes
 Base sizes that are the basis of Gutenberg. All calculations are based on these sizes.
 
 ```sass
@@ -111,10 +111,10 @@ $leading-rem: $leading / $base;
 
 *Note: ```$leading``` number gets rounded because different browsers treat decimal pixels differently. You should configure Sass to round numbers to 15 decimals to get the best results with Gutenberg. If not, some sizes might seem to break the baseline grid.*
 
-###Modular scale
+### Modular scale
 A collection of sizes based on [Modular Scale](http://www.modularscale.com/) by Tim Brown. Only used as a guide for now. *A possibility to change modular sizes is planned for future releases.*
 
-###Colors
+### Colors
 All color variables.
 
 ```sass
@@ -129,7 +129,7 @@ $color-link-active: red;
 $color-link-visited: $color-font-light;
 ```
 
-###Headings options
+### Headings options
 File: ```/src/style/modules/_heading.scss```
 
 All heading sizes, line-heights and margins are all stored in this Sass map.
@@ -147,7 +147,7 @@ $headings: (
 
 Numbers from left to right are: font-size, line-height, margin-top, margin-bottom.
 
-###Horizontal rule
+### Horizontal rule
 File: ```/src/style/modules/_horizontal-rule.scss```
 
 Horizontal rule comes in two styles: line and type. General settings for horizontal rule are ```$hr-margin``` (for mobile), ```$hr-mobile-desktop``` (can match $hr-margin if no difference for desktop screens required) and ```$hr-color```.
@@ -173,9 +173,9 @@ The line style can be configured by width and height, both set in pixels. The ty
 
 *An example of 'type' horizontal rule.*
 
-##Special elements and classes
+## Special elements and classes
 
-###Float and align classes
+### Float and align classes
 Gutenberg has some classes that work very well with elements like figures, quotes and headings.
 
 ```css
@@ -188,7 +188,7 @@ Gutenberg has some classes that work very well with elements like figures, quote
 .alignRight // Aligns text to the right
 ```
 
-###Attention grabber
+### Attention grabber
 *New since 1.1 update.* Usually used as an intro of the text. Makes the text slightly bigger than body text which results in a nice contrast.
 
 <img src="https://cloud.githubusercontent.com/assets/3218960/12720206/7a0e6c14-c8f1-11e5-8bff-d78521ef13c4.png" alt="Attention grabber" width="450" style="border:1px solid #ccc">
@@ -201,7 +201,7 @@ Gutenberg has some classes that work very well with elements like figures, quote
 </p>
 ```
 
-###Figures
+### Figures
 Figures can be floated with the ```.floatLeft``` or ```.floatRight``` classes. Floated figures are pushed outside of text content on desktop screens but not on mobile.
 
 ```html
@@ -215,7 +215,7 @@ Figures can be floated with the ```.floatLeft``` or ```.floatRight``` classes. F
 
 *An example of a figure with ```.floatLeft``` class applied.*
 
-###Blockquote
+### Blockquote
 Blockquotes are indented, font-size is slightly smaller than body text and in italics.
 
 Correct semantic HTML code for blockquotes:
@@ -232,7 +232,7 @@ Correct semantic HTML code for blockquotes:
 
 *An example of a blockquote.*
 
-###Quote
+### Quote
 *New since 1.1 update.* Quotes that are also figures are bigger and can be floated with .floatLeft or floatRight classes.
 
 HTML code for quotes:
