@@ -1,5 +1,3 @@
-[![Stand With Ukraine](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/banner2-direct.svg)](https://standwithukraine.pp.ua)
-
 ## Getting started
 ### Installation
 Gutenberg is built with Sass and [Grunt](http://gruntjs.com/). Fork or download the repository to get started.
